@@ -1,0 +1,8 @@
+{
+  "name": "aws-app-demo",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ]
+}
